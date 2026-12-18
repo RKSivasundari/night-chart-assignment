@@ -1,0 +1,20 @@
+Assignment ID: 300b1588bb2f02fe9aad7b98
+Source: Interactive "Daily revenue" chart (Week 1: D01-D06, Week 2: D07-D12)
+
+Reproducible Extraction Steps:
+1. Open the interactive "Daily revenue" chart page for assignment 300b1588bb2f02fe9aad7b98.
+2. Select "Week 1" and click each date control from D01 through D06 to read the exact whole-dollar USD value:
+   - D01: 77220
+   - D02: 68756
+   - D03: 42008
+   - D04: 84752
+   - D05: 16733
+   - D06: 26402
+3. Switch to "Week 2" and click each date control from D07 through D12 to read the exact whole-dollar USD value:
+   - D07: 28502
+   - D08: 85939
+   - D09: 93843
+   - D10: 29096
+   - D11: 40043
+   - D12: 31544
+4. Save the JSON object to report.json and commit report.json, README.md, and extract.txt together in one commit without tokens, emails, or sign-in links.
